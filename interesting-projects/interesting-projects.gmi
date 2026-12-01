@@ -1176,13 +1176,6 @@ org-mode parser
 :lightweight-markup:org
 :programmed-in:clojure
 
-=> https://markdoc.dev/ Markdoc
-Documentation site builder that uses Markdown
-:kind:cli
-:programmed-in:typescript
-:lightweight-markup:markdown
-:tool:documentation
-
 => https://liascript.github.io/ LiaScript
 Interactive course builder that uses Markdown. Exports to SCORM, ePUB...
 :kind:service
