@@ -1166,21 +1166,6 @@ org-mode parser
 :lightweight-markup:org
 :programmed-in:clojure
 
-=> https://liascript.github.io/ LiaScript
-Interactive course builder that uses Markdown. Exports to SCORM, ePUB...
-:kind:service
-:programmed-in:elm
-:lightweight-markup:markdown
-:tool:documentation
-:education
-
-=> https://hedgedoc.org/ HedgeDoc
-Collaborative Markdown editor with cute attributed blockquotes for commenting
-:kind:service
-:programmed-in:typescript
-:lightweight-markup:markdown
-:tool:documentation
-
 => https://github.com/nota-lang/bene/ Bene
 A Lightweight EPUB Reader
 :kind:service
