@@ -59,6 +59,7 @@ Checks all my boxes, except:
 * Currently Typst is very oriented towards generating paged documents in PDF format. There is some experimental HTML support.
 * It includes a full programming language, which is mostly good (very extensible), but this might increase complexity undesirably
 * Changing styling is complex.
+* There are some internationalization challenges, such as writing numbers in locales that use commas for decimal numbers.
 
 Typst is very new and is not yet very popular.
 
@@ -159,3 +160,7 @@ On some cases, using more sophisticated collaboration features such as using exi
 Documents should be accessible by anyone, including those who use a screenreader or text to voice systems to hear documents aloud.
 
 Document complexity, such as the use of maths, diagrams or complex structure, can cause accessibility to become more complex.
+
+### Internationalization
+
+Hyphenation, number formatting, and other features frequently require explicit support for different languages.
