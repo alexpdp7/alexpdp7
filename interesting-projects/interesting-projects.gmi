@@ -1017,16 +1017,6 @@ Convert scanned handwriting to PDF
 :print:pdf
 :programmed-in:python
 
-=> https://letsconvene.im/ Convene
-Browser-based conversations without accounts
-:kind:service
-:instant-messaging:matrix
-
-=> https://github.com/kiwiirc/plugin-conference KiwiIRC - Audio / Video conferencing
-Integrate Jitsi Meet with Kiwi IRC
-:kind:service
-:instant-messaging:irc
-
 => https://keeweb.info/ KeeWeb
 Desktop and browser app for KeePass with sync
 :kind:service
@@ -1243,13 +1233,6 @@ A static site generator for Git repositories
 :kind:cli
 :programmed-in:rust
 :vcs:git
-
-=> https://github.com/parenworks/clatter.el clatter.el
-Emacs IRC client with Soju support
-:instant-messaging:irc
-:kind:tui
-:programmed-in:elisp
-:editor:emacs
 
 => https://tsunami-udp.sourceforge.net/ Tsunami UDP Protocol
 UDP file transfer utility that was used to great success at a previous job

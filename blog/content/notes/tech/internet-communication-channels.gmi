@@ -28,6 +28,8 @@ How tightly the people behind the channel control clients is a good indicator of
 
 ### IRC
 
+=> modern-irc See also modern IRC.
+
 IRC is a real-time chat protocol created in 1988 that is still in use. Many perceive flaws in IRC that seem to make it a bad choice. However, many IRC flaws have been addressed in recent times and I believe it is a good choice in many (but not all) scenarios.
 
 The biggest traditional issue with IRC is channels without history, where you cannot see messages posted while you were offline. (If you suspend or turn off your laptop, you will be offline in IRC. Even if you run your IRC client continuously on your client, if your phone goes out of coverage or your phone suspends your IRC client, you will be offline.) However, nowadays you can create channels with history.
@@ -52,10 +54,12 @@ Interesting projects:
 
 => https://github.com/ObsidianIRC/ObsidianIRC ObsidianIRC (web client)
 => https://kiwiirc.com/ Kiwi IRC (web client)
+=> https://github.com/kiwiirc/plugin-conference KiwiIRC-Jitsi Meet integration
 => https://codeberg.org/emersion/gamja Gamja (web client)
 => https://soju.im/ Soju (bouncer)
 => https://halloy.chat/ Halloy (graphical desktop client)
 => https://git.sr.ht/~delthas/senpai Senpai (terminal client)
+=> https://github.com/parenworks/clatter.el clatter.el (Emacs client)
 
 ### Delta Chat
 
@@ -89,6 +93,8 @@ But also some disadvantages compared to IRC:
 * Users need to create accounts.
 * Using end-to-end encryption makes some usage harder. (Although end-to-end encryption is optional.)
 * There are fewer clients and tools, and generally they are more complex, more resource intensive, and less featureful. (And not all clients support all features.)
+
+=> https://letsconvene.im Convene implements browser-based conversations without accounts on top of the Matrix protocol.
 
 ### Other alternatives to consider
 
@@ -129,3 +135,7 @@ Compared to mailing lists:
 * Finding a forum service or hosting one is simpler than email.
 
 Social networks tend to be slightly different communication channels than instant messaging or asynchronous messaging. Alternatives to social networks also exist. However, in my opinion, social network-style communication is not optimal for "communities" in most cases. Still, you might want to explore alternatives. The Fediverse (or ActivityPub) has many different varieties of communication channels that might suit your needs.
+
+## Bridges
+
+=> https://src.presi.org/darcs/irgramd irgramd is a gateway between IRC and Telegram.

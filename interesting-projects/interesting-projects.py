@@ -76,10 +76,18 @@ while concrete_tags:
         links = [l for l in links if l not in chosen_links]
         concrete_tags[concrete_tag] = links
 
-print("# Interesting projects")
-print()
-print("I do not like GitHub stars, and every day there are more projects outside GitHub")
-print()
+print("""
+# Interesting projects
+
+I do not like GitHub stars, and every day there are more projects outside GitHub.
+
+See also:
+
+=> tech/document-formats Document formats
+=> software-i-use Software I use
+=> tech/internet-communication-channels Internet communication channels
+
+""".lstrip())
 
 previous_tag = None
 
