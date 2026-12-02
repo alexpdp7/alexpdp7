@@ -8,5 +8,5 @@ Send me a message with XMPP/Jabber to koalillo at conversations dot im.
 
 => https://alex.femto.pub/@coder@alex.femto.pub/ My @coder@alex.femto.pub Fediverse account
 => https://alex.femto.pub/@yo@alex.femto.pub/ My @yo@alex.femto.pub general Fediverse account in Spanish
-=> https://github.com/alexpdp7/alexpdp7 My personal repository in GitHub and my account with more material
+=> https://github.com/alexpdp7/alexpdp7 My personal repository in GitHub and my account with more material. This repository contains this entire site, so you can check there its change history.
 => https://www.linkedin.com/in/alexcorcoles/ My LinkedIn profile
