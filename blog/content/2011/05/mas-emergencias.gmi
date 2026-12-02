@@ -1,9 +1,10 @@
 # 2011-05-04 Más emergencias
 
-=> images/IMG_4463.jpg Libros nuevos que he comprado [IMG]
-[1]
+Libros nuevos que he comprado, las nuevas incorporaciones son:
 
-Las nuevas incorporaciones son The Data Model Resource Book: v.1: A Library of Universal Data Models for All Enterprises: Vol 1[2], 2[3] y 3[4]; Death March[5] y The Visual Display of Quantitative Information[6].
+* The Data Model Resource Book: A Library of Universal Data Models for All Enterprises, volúmenes 1-3
+* Death March
+* The Visual Display of Quantitative Information
 
 Primeras impresiones:
 
@@ -11,10 +12,4 @@ Primeras impresiones:
 * Death March es brillante.
 * Visual Display está bien... pero yo me esperaba más
 
-
-=> http://alex.corcoles.net/wp-content/uploads/2011/05/IMG_4463.jpg 1: http://alex.corcoles.net/wp-content/uploads/2011/05/IMG_4463.jpg
-=> http://www.amazon.co.uk/Data-Model-Resource-Book-Enterprises/dp/0471380237/ref=sr_1_1?ie=UTF8&amp;qid=1304532338&amp;sr=8-1 2: http://www.amazon.co.uk/Data-Model-Resource-Book-Enterprises/dp/0471380237/ref=sr_1_1?ie=UTF8&amp;qid=1304532338&amp;sr=8-1
-=> http://www.amazon.co.uk/Data-Model-Resource-Book-Universal/dp/0471353485/ref=sr_1_3?ie=UTF8&amp;qid=1304532338&amp;sr=8-3 3: http://www.amazon.co.uk/Data-Model-Resource-Book-Universal/dp/0471353485/ref=sr_1_3?ie=UTF8&amp;qid=1304532338&amp;sr=8-3
-=> http://www.amazon.co.uk/Data-Model-Resource-Book-Universal/dp/0470178450/ref=sr_1_2?ie=UTF8&amp;qid=1304532338&amp;sr=8-2 4: http://www.amazon.co.uk/Data-Model-Resource-Book-Universal/dp/0470178450/ref=sr_1_2?ie=UTF8&amp;qid=1304532338&amp;sr=8-2
-=> http://www.amazon.co.uk/Death-March-Yourdon-Press-Edward/dp/013143635X/ref=sr_1_1?ie=UTF8&amp;qid=1304532434&amp;sr=8-1 5: http://www.amazon.co.uk/Death-March-Yourdon-Press-Edward/dp/013143635X/ref=sr_1_1?ie=UTF8&amp;qid=1304532434&amp;sr=8-1
-=> http://www.amazon.co.uk/Visual-Display-Quantitative-Information/dp/0961392142/ref=sr_1_1?ie=UTF8&amp;qid=1304532465&amp;sr=8-1 6: http://www.amazon.co.uk/Visual-Display-Quantitative-Information/dp/0961392142/ref=sr_1_1?ie=UTF8&amp;qid=1304532465&amp;sr=8-1
+=> ../../notes/tech/books Actualización: he incluido Death March en una lista en inglés sobre los libros técnicos que he leído.

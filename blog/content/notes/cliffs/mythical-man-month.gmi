@@ -1,5 +1,7 @@
 # The mythical man-month
 
+=> ../tech/books See also my notes in technical books I've read.
+
 ## Chapter 1: the tar pit
 
 "Program": complete in itself, ready to be run by the author on the system on which it was developed. What we initially develop and delivers some value is normally a program.

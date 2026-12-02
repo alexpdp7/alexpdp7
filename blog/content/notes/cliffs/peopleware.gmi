@@ -1,5 +1,7 @@
 # Peopleware
 
+=> ../tech/books See also my notes in technical books I've read.
+
 ## I. Managing the human resource
 
 People are different from software.

@@ -1,0 +1,74 @@
+# Books
+
+Notes about technical books I've read. If you know me and you're interested in one, I might have a physical copy that you can borrow.
+
+## Recommended books
+
+### Slack (DeMarco, 2001)
+
+This is perhaps my favorite book about managing software teams, and the advice probably applies to other areas.
+
+On the other hand, it's a very simple book that explains how chasing 100% efficiency and having people busy all the time is a bad idea, providing a ton of stories, explanation, and context.
+
+Even if the idea is simple, perhaps having all the support can help you convince others that Slack (having time to think) is a good thing to have, though.
+
+### Peopleware (DeMarco, 1987)
+
+=> ../cliffs/peopleware My Cliff's notes
+
+Peopleware might be the most comprehensive book to understand software development and the people who participate in it.
+
+It is quite a long book, but it's an easy read... and you can easily skip around chapters or use it as a reference to deal with specific situations.
+
+### The Mythical Man-Month (Brooks, 1975)
+
+=> ../cliffs/mythical-man-month My Cliff's notes
+=> ../../2010/12/the-mythical-man-month-and-other-essays-on-software-engineering-anniversary-edition My review in Spanish
+
+The Mythical Man-Month has earned its fame by managing to continue to be mostly current for over half a century. And the parts that are not current give you some insight on the history of software development, which is also interesting.
+
+The first chapter explains how turning something into a product triples its cost and how integrating something into a bigger product triples the cost again, making some software projects take nine times as expected, which likely explains many of the issues with development time estimation that we continue to face.
+
+The rest of the book is also powerful; "no silver bullet" explains how our job does not evolve so quickly because there are no easy solutions and "the second-system" effect is a cautionary tale about how when we intend everything that broke the first time we tend to do it even worse. The rest of the essays cover estimating time, architecture, reliability, prototypes, and many other topics which are essential to software development.
+
+### This is Lean (Modig, 2011)
+
+Beyond Agile and Scrum, Lean might be a higher level approach to development of products in general. I think this book does a good job of illustrating Lean principles and helping you identify where they are needed and apply them.
+
+### Designing Data-Intensive Applications (Kleppmann, 2016)
+
+=> ../../2020/07/designing-data-intensive-applications My review in Spanish
+
+I got this book when a company I worked for closed down. It already had some fame and I snagged it up.
+
+My software development career has centered around systems where reliable data storage was the number one priority. This book will help you understand how most data storage systems in use today work, so that you can understand how to choose one and use it efficiently.
+
+(I still think relational databases should always be the default choice and in most cases they are all that is needed, but it's good to know a bit more than that.)
+
+### The New Economics (Deming, 1993)
+
+=> ../../2020/07/the-new-economics-for-industry-government-education My review in Spanish
+
+This book was on the border between being recommended or not.
+
+On one hand, Deming is a highly influential character and you might trace the roots of concepts such as the Toyota way to him. This book contains a great analysis of how companies work that provides much of the insight you need to understand why everything is broken.
+
+On the other hand, I really dislike how Deming writes and how he illustrates some points.
+
+You might find better value on a distilled version, such as a good book on Lean, but I included it in recommended because of its historical value.
+
+## Other books
+
+### Death March (Yourdon, 1997)
+
+I bought this in 2011 when I had participated in some light death marches and anticipated being in a few more.
+
+I remember it was an entertaining read, and might help you get your bearings if you are in a death march and give you some advice, but I'm not sure it's very useful outside of that.
+
+### An elegant puzzle (Larson, 2019)
+
+This is a thick book that I found difficult to finish, as it didn't give me many new insights. It does contain good material, but if you read all the books above this one in this list, you might not need it.
+
+### Team Topologies (Skelton and Pais, 2019)
+
+This book was a huge hit when it came out as it described some concepts in team work that many of us were seeing, but that were not well-identified at the time, and provided some insight around that. However, if such concepts are not already well-identified nowadays, they'll soon be or will get outdated, so there's likely better uses of your time than reading this book, even if it's not bad at all.

@@ -1,5 +1,7 @@
 # 2020-07-05 Designing Data-Intensive Applications
 
+=> ../../notes/tech/books Actualización: lo he incluido en una lista en inglés sobre los libros técnicos que he leído.
+
 Creo que una métrica fundamental de un libro técnico es su periodo de vigencia, especialmente en contraste con su precio y tamaño.
 
 Aunque me parece poco probable que este "DDIA" tenga una vida tan larga como pongamos "The Mythical Man-Month", que a sus 45 años muchos aún deberían leer, creo que es un libro que puede ser útil durante quizá más de una década. Proporciona una visión bastante general sobre el mundo del almacenado y procesado de datos, con el nivel de detalle suficiente para poder evaluar y comparar las diferentes tecnologías existentes para poder tomar decisiones informadas.

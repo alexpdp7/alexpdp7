@@ -1,5 +1,7 @@
 # 2020-07-05 The New Economics for Industry, Government, Education
 
+=> ../../notes/tech/books Actualización: lo he incluido en una lista en inglés sobre los libros técnicos que he leído.
+
 No sé dónde vi recomendado este curioso libro de William Edwards Deming, un sr. creo que desconocido para el gran público, pero famoso en círculos económicos y que al parecer podría ser el bisabuelo de todas las modas ágiles/lean/etc. que están en boga últimamente.
 
 La redacción es lo que más llama la atención del libro. Deming no podría ser más imperativo y técnico, incluso dentro de lo que suele ser un libro técnico, y eso distrae.
