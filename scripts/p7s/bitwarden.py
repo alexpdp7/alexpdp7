@@ -40,3 +40,11 @@ def get_item(server, email, uuid):
     with b.login(server, email):
         b.sync()
         return b.get_item(uuid)
+
+
+@contextlib.contextmanager
+def default():
+    b = Bitwarden()
+    with b.login("https://vaultwarden.pdp7.net", "alex@corcoles.net"):
+        b.sync()
+        yield b
