@@ -1,0 +1,53 @@
+# 2026-12-05 Un ordenador o menos
+
+Si hoy mirásemos un sistema UNIX de finales de los ochenta, nos resultaría bastante familiar. En 1984 apareció el sistema X11 para mostrar un entorno gráfico manejado con un ratón que todavía sobrevive a día de hoy y que ha influenciado gran parte de los entornos gráficos de hoy en día. Además, salvo el navegador de Internet que apareció en 1990, los sistemas UNIX ya vivían conectados a Internet, con correo electrónico, mensajería instantánea o chats. Aunque móviles y otros dispositivos modernos van abandonando los sistemas de ficheros en carpetas, también reconoceríamos esta forma de guardar nuestros datos.
+
+En el ámbito doméstico, las máquinas con Windows 95 o los últimos Mac antes de OS X ya se parecen bastante a los ordenadores actuales, especialmente en cuanto ese ordenador se conectó a Internet.
+
+Últimamente creo que uno de los cambios más sutiles respecto a esas épocas es algo más sutil pero más importante de lo que parece a simple vista.
+
+En esas épocas, cada persona usaba un ordenador únicamente. O incluso menos; compartiendo un ordenador entre varios miembros de una familia o en el caso de los sistemas UNIX, con varios terminales para el uso concurrente por parte de varios usuarios de un ordenador central.
+
+Esto quería decir que nuestros datos vivían en un único ordenador "nuestro".
+
+Poco después, quizá comenzásemos a trabajar con el ordenador doméstico y con el del trabajo. Y un poco más adelante, añadimos el móvil a nuestras vidas, que aunque en muchos sentidos es un dispositivo mucho más limitado que un ordenador, para mucha gente se convierte en el centro de su vida digital. Y en paralelo, los portátiles sobrepasan a los ordenadores de escritorio e incluso aparecen las tabletas.
+
+Yo soy un caso extremo; uso dos sobremesas, un portátil y un móvil. Quizá ya hay mucha gente que sólo usa un móvil y quizá un portátil para el trabajo. Pero en la mediana seguramente hay mucha gente con uno o dos portátiles y un móvil.
+
+Aunque quizá con la muerte de los ordenadores (de la que ya os he hablado demasiadas veces) la media de número de dispositivos por usuario vuelva a bajar acercándose al uno, no sería descabellado que en muchos contextos, contando ordenadores, móviles y tablets, la media esté hoy en dos y pico.
+
+Pero los entornos informáticos que arrastramos hasta hoy desde los ochenta y los noventa nacieron en un contexto de un ordenador por persona, y creo que es algo que está teniendo consecuencias importantes.
+
+Uno de los ejemplos que nos ayudan a ver esto es Gmail que en 2004 apareció con su giga de correo gratuito y su acceso desde el navegador. Hasta el momento, la mayoría de gente tenía un programa de correo en su ordenador configurado para bajar su correo al almacenamiento de su ordenador, y por tanto se necesitaba poco espacio en la cuenta de correo. Pero esto impedía que consultásemos nuestro correo si no estábamos delante de nuestro ordenador.
+
+Los usuarios de sistemas UNIX eran un poco más afortunados. En muchos casos, el ordenador que usaban era también el servidor de correo que almacenaba sus mensajes, pero podían conectarse a ese ordenador desde cualquier parte del mundo para usar su programa de correo.
+
+Pero con Gmail, podías acceder a todo tu correo desde tu ordenador de casa, desde el trabajo, o incluso desde el móvil.
+
+(El resultado es el que conocemos. ¿Cuánta gente conocéis que no usa una cuenta de Gmail? Quizá unos cuantos todavía usen una cuenta de correo de Microsoft, cuyo Hotmail [que no era de Microsoft en aquel momento] ofrecía quinientas veces menos almacenamiento que el giga de Gmail, pero que pronto respondieron a Gmail con almacenamiento similar. En mi opinión, Gmail arrasó porque Google entendió que la gente comenzaba a usar más de un dispositivo y quería acceder a todo su correo desde todos ellos.)
+
+Esto siguió evolucionando con la famosa nube, que en una de sus acepciones es que ya no guardamos nuestros datos en nuestros ordenadores para guardarlos en un ordenador de identificación difusa y fuera de nuestro alcance.
+
+Esto es algo muy atractivo cuando tenemos más de un dispositivo. Aunque en muchos casos podemos seguir trabajando con las formas tradicionales de la era del ordenador único, la mayoría se entrega a esta forma de trabajar en la nube, que entre otras cosas, nos atrapa en proveedores que custodian todos nuestros datos de manera que nos cuesta un esfuerzo importante cambiar.
+
+Lo curioso del tema es que en teoría podemos seguir viviendo en los noventa y evitar todo este montaje. Pero esto cae un poco por los suelos en cuanto queremos usar más de un dispositivo, ya que las aplicaciones clásicas almacenan datos y configuración en el dispositivo donde se ejecutan y muy raramente nos permiten pasar de un dispositivo a otro transparentemente sin mucho esfuerzo. Por tanto, lo natural es moverse a las aplicaciones en la nube que nos dan esto gratis.
+
+Anteriormente, un programador podía escribir una aplicación para ordenadores convencionales y sólo preocuparse de publicarla y distribuirla. Hoy en día puede seguir haciendo esto, pero si desea que su aplicación sea multidispositivo, en general debe enfrentarse a una nueva tarea completamente distinta de la programación y la distribución: debe gestionar un servicio para almacenar los datos de la aplicación, que debe mantener en funcionamiento todos los días del año y que debe tener capacidad para todos los usuarios que tenga.
+
+Esto es algo pequeño para las grandes empresas como Microsoft y Google, pero grande para el pequeño desarrollador. El resultado es que la mayoría de aplicaciones e incluso sistemas operativos tradicionales se quedan fuera del mundo multidispositivo.
+
+Hay alternativas a esto, pero pocas.
+
+Los usuarios de dispositivos Apple suelen tener una cuenta gratuita del servicio iCloud de Apple. iCloud tiene una funcionalidad para almacenar datos de aplicaciones, de manera que el desarrollador de aplicaciones para dispositivos Apple puede contar con esta funcionalidad para hacer que su aplicación funcione mejor para los usuarios con varios dispositivos. La verdad que no estoy muy metido en el mundo Apple y no sé si esto es poco o muy común, pero la opción está ahí.
+
+Curiosamente, Microsoft contrasta con Apple porque sus intentos de integrar Windows con sus servicios como OneDrive siempre se enfrenta a un rechazo de los usuarios. Los servicios de nube de Microsoft ofrecen funcionalidades parecidas a las de los servicios de Apple, pero a mi entender, no es frecuente encontrar aplicaciones para Windows con soporte multidispositivo. Además, Apple dispone de una solución completa de ordenadores, tabletas y móviles, mientras que Windows sólo existe en los ordenadores y los dispositivos adicionales de sus usuarios serán móviles Android o tendrán otros aparatos fabricados por Apple.
+
+Google tiene una solución más integrada al controlar una barbaridad del mercado móvil, pero sus intentos para expandirse a los ordenadores sólo avanzan en ciertos entornos concretos. Y parece que sus últimos Googlebook que sustituyen a sus portátiles ChromeOS se plantean más como un "accesorio" de un móvil, lo que supone una solución más bien curiosa al entorno multidispositivo. (El móvil es un cliente de los servicios en la nube de Google y el portátil se sincroniza con el móvil.)
+
+Fuera de Apple, nadie parece ofrecer una solución multidispositivo completa. La situación es todavía más pobre para los que somos amantes del autohospedado, pues ahí existen algunas cosas, pero nada que goce de la más mínima popularidad y reconocimiento como para tener la masa crítica para hacerlo práctico para nada.
+
+(Una mención aparte se refiere a la configuración de los ordenadores. NixOS es una distribución Linux marciana que permite guardar toda la configuración del ordenador en un fichero de texto que podemos mover a otra máquina para configurarla de la misma manera. Se complementa con Home Manager que hace lo mismo con la configuración del usuario. Son soluciones que han tenido mucho impacto dentro del 0,1% de los usuarios más sofisticados, pero que requiere un esfuerzo y unos conocimientos que seguramente no merecen la pena a la mayoría. Y aun así, no cubre el almacenamiento de datos, sólo la configuración.)
+
+Una de las soluciones autohospedadas más populares para almacenar datos es Nextcloud, del que también existen proveedores que te dan un servicio de Nextcloud sin tener que gestionarlo. He estado investigando un poco y tiene un par de características que podrían usarse para soportar el almacenamiento de datos de aplicaciones para varios dispositivos, y parece ser que están trabajando en una solución más clara.
+
+Pero en estos momentos, soy pesimista. Creo que el grueso de la población irá poco a poco a sólo tener un móvil personal controlado por grandes empresas y con menos posibilidades que los ordenadores convencionales que existían hace treinta o cuarenta años y quizá una tableta y un ordenador gestionado por la empresa en la que trabaja. Algunos frikis, cada vez menos, haremos los esfuerzos para seguir usando los clásicos ordenadores convencionales que nos brindan muchas más oportunidades y posibilidades. Pero parece que de momento estamos retrocediendo en este sentido y que este retroceso sólo podría cambiar su tendencia en la siguiente revolución que todavía no se atisba.
