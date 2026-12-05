@@ -32,7 +32,7 @@ coppewebite-to-rss <index.gmi https://alex.corcoles.net . >index.rss
 $HERE/footers.py $HERE/content
 
 echo Converting to HTML
-find . -name '*.gmi' -print0 | xargs -0 coppewebite-to-html --css $HERE/style.css
+find . -name '*.gmi' -print0 | xargs -P $(nproc) -n 200 -0 coppewebite-to-html --css $HERE/style.css
 coppewebite-to-html index.gmi --feed-title "El blog es mío" --feed-href index.rss --css $HERE/style.css
 
 echo Done
