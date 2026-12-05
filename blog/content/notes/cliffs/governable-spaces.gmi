@@ -1,6 +1,12 @@
 # Governable spaces
 
 => https://luminosoa.org/site/books/m/10.1525/luminos.181/
+=> https://www.ucpress.edu/read/books/governable-spaces
+
+See also:
+
+=> https://hintjens.wdfiles.com/local--files/books/social-architecture.pdf Social Architecture, founder of the ZeroMQ community
+
 
 ## Introduction: democracy in the wild
 
