@@ -37,9 +37,6 @@ def setup_nextcloud():
         subprocess.run(["flatpak", "install", "com.nextcloud.desktopclient.nextcloud"], check=True)
         input("complete the setup")
 
-    if not (home / ".ssh").exists():
-        subprocess.run(["ln", "-s", home / "Nextcloud" / "_ssh", home / ".ssh"], check=True)
-
     dotfiles_dir = home / "Nextcloud" / "dotfiles"
 
     for dotfile in dotfiles_dir.glob("*"):
