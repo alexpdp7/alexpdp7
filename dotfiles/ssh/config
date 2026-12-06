@@ -1,0 +1,18 @@
+HashKnownHosts no
+UserKnownHostsFile ~/git/alexpdp7/dotfiles/ssh/known_hosts
+
+Host libreelec.bcn.int.pdp7.net
+     User root
+
+Host libreelec.mad.int.pdp7.net
+     User root
+
+Host *.pdp7.net
+     User alex
+
+Host cesar-casa.pdp7.net
+     Port 2222
+
+Host git.pdp7.net
+     HostName git.h1.int.pdp7.net
+     ProxyJump h1.pdp7.net
