@@ -18,7 +18,7 @@ for ref in refs:
         pushed_commit = to
 
 if not pushed_commit:
-    print("Not pushing to {target_ref}, move on")
+    print(f"Not pushing to {target_ref}, move on")
     sys.exit(0)
 
 print(f"Building {pushed_commit}", flush=True)
