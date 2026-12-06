@@ -1,0 +1,7 @@
+[user]
+	name = alex
+	email = alex@pdp7.net
+[pull]
+	ff = only
+[init]
+	defaultBranch = main

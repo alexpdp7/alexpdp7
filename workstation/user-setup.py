@@ -19,3 +19,4 @@ _(BIN / "setup-ubpkg")
 # Latest Bitwarden CLI not compatible with EPEL Vaultwarden https://github.com/dani-garcia/vaultwarden/issues/7820
 _(BIN / "install-bitwarden-cli", "2026.8.0")
 _(BIN / "setup-ssh")
+_(BIN / "setup-git")
