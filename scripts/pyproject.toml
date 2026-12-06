@@ -18,6 +18,7 @@ senpai = 'p7s.senpai:main'
 ledger = 'p7s.ledger:main'
 google-meet-toggle-mute = 'p7s.google_meet:toggle_mute'
 google-meet-install-stream-deck-wsbroad-server = 'p7s.google_meet:install_stream_deck_google_meet_wsbroad_server'
+install-bitwarden-cli = 'p7s.bitwarden:install_cli_main'
 
 [tool.uv]
 package = true
