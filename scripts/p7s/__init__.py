@@ -4,9 +4,9 @@ import os, pathlib, shlex, shutil, subprocess, sys, textwrap
 THIS_REPO = pathlib.Path(__file__).parent.parent.parent
 
 
-def run(*args):
+def run(*args, cwd=None):
     print(shlex.join(map(str, args)))
-    return subprocess.run(args, check=True)
+    return subprocess.run(args, check=True, cwd=cwd)
 
 
 def nix_portable(command):
