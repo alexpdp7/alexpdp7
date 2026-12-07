@@ -30,7 +30,7 @@ while _("incus", "exec", INSTANCE_NAME, "uptime", check=False).returncode != 0:
     time.sleep(1)
 
 _("incus", "config", "device", "add", INSTANCE_NAME, "here", "disk", f"source={THIS_REPO}", "path=/here")
-_("incus", "exec", INSTANCE_NAME, "--", "apt", "full-upgrade", "-U")
+_("incus", "exec", INSTANCE_NAME, "--", "apt", "full-upgrade", "-U", "-y")
 _("incus", "exec", INSTANCE_NAME, "--", "apt", "install", "-y", "python3")
 _("incus", "exec", INSTANCE_NAME, "--", "/here/workstation/root-setup.py")
 _("incus", "exec", INSTANCE_NAME, "--", "adduser", USER, "--disabled-password", "--comment", "")
