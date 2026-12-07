@@ -9,7 +9,7 @@
   command:
     argv:
       - curl
-      - "{{ url.stdout|from_json|json_query(ragent['package_key'][ansible_os_family][ansible_distribution_major_version][ansible_architecture]) }}"
+      - "{{ url.stdout|from_json|json_query(ragent['package_key'][ansible_facts['os_family']][ansible_facts['distribution_major_version']][ansible_facts['architecture']]) }}"
       - -o
       - /tmp/ragent_downloaded_package.zip
       - --header
@@ -27,7 +27,7 @@
     name: ragent
     state: absent
 - name: install package
-  command: "{{ ragent['install_command'][ansible_os_family] }} /tmp/{{ unzipped.files[0] }}"
+  command: "{{ ragent['install_command'][ansible_facts['os_family']] }} /tmp/{{ unzipped.files[0] }}"
 - name: configure service
   service:
     name: ragent
@@ -35,10 +35,10 @@
     state: restarted
 - name: open firewall
   command: firewall-cmd --permanent --add-port=21488/tcp
-  when: ansible_os_family == "RedHat" and ansible_distribution_major_version in ("7", "8", "9") and ansible_virtualization_type != "lxc" and not network.disable_firewall|default(False)
+  when: ansible_facts['os_family'] == "RedHat" and ansible_facts['distribution_major_version'] in ("7", "8", "9") and ansible_facts['virtualization_type'] != "lxc" and not network.disable_firewall|default(False)
 - name: reload firewall
   command: firewall-cmd --reload
-  when: ansible_os_family == "RedHat" and ansible_distribution_major_version in ("7", "8", "9") and ansible_virtualization_type != "lxc" and not network.disable_firewall|default(False)
+  when: ansible_facts['os_family'] == "RedHat" and ansible_facts['distribution_major_version'] in ("7", "8", "9") and ansible_facts['virtualization_type'] != "lxc" and not network.disable_firewall|default(False)
 - name: force check
   community.general.nagios:
     action: forced_check
