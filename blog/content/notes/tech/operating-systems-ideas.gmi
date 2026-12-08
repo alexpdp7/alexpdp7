@@ -1,0 +1,19 @@
+# Operating systems ideas
+
+## Distributions that integrate with "language package repositories"
+
+Linux distributions and other OSS operating systems that provide package management have been facing a crisis since language package repositories such as NPM, pypi or crates.io made using dependencies when writing software easier. Much software developed in those languages moves faster than traditional C software and distributions and just a few distributions seem to be able to keep up and package most of the software their users want.
+
+I have no idea about the fine details of package managers, but I think an avenue worth exploring is creating an operating system whose native package manager can integrate with alien repositories.
+
+For example, it should be possible to install software from pypi and have it be part of the general update process of the operating system.
+
+## Flatpak as a universal application platform
+
+Modern desktop applications require many features to integrate with the underlying operating system, such as global shortcuts or sandboxing.
+
+Flatpak seems to be the leading reasonably open solution to distributing applications for Linux systems that encompasses technologies to provide those additional features, such as portals.
+
+Because everything in Flatpaks is open source, it should be easier to make Flatpaks run on other operating systems such as Windows or macOS than doing the opposite (as in Wine).
+
+If making Flatpaks for Windows and macOS was the best way for proprietary software vendors to write software that can run on Windows and macOS, then likely many users of other operating systems that also supported Flatpak would find it easier to use some proprietary software that they need.
