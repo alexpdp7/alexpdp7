@@ -17,3 +17,40 @@ Flatpak seems to be the leading reasonably open solution to distributing applica
 Because everything in Flatpaks is open source, it should be easier to make Flatpaks run on other operating systems such as Windows or macOS than doing the opposite (as in Wine).
 
 If making Flatpaks for Windows and macOS was the best way for proprietary software vendors to write software that can run on Windows and macOS, then likely many users of other operating systems that also supported Flatpak would find it easier to use some proprietary software that they need.
+
+## Declarative workstation setup
+
+NixOS/Home Manager seem like a good solution, but they are too all-or-nothing for my tastes and they lock you in excessively in my opinion.
+
+=> ../../cgit/alex/alexpdp7.git/tree/workstation See my workstation setup.
+
+### Wireless networks/VPN connections
+
+Netplan seems to be the closest, but no secure secret integration and it does not support the VPN system I use currently for workstations.
+
+If writing a generic component, how to handle secret storage? Integrating with general user password managers such as Bitwarden seems to be a good option, but how to scope access so the declarative workstation setup can not access all secrets?
+
+### GNOME
+
+dconf dump/load seem a decent basis.
+
+### User configuration files
+
+GNU stow seems sufficient.
+
+### Secrets integration
+
+I'm currently using Bitwarden CLI to access my Vaultwarden self-hosted vault, but it's  not great.
+
+### Firefox
+
+=> https://github.com/mozilla/policy-templates
+
+* Bitwarden
+* NoScript
+
+### Thunderbird
+
+### Nextcloud
+
+### Flatpaks

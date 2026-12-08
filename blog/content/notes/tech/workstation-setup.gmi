@@ -4,9 +4,7 @@ Mostly a reminder of stuff that I need to configure (and perhaps automate).
 
 * FreeIPA enrollment
 * GNOME (pinned apps, seconds in clock, PaperWM)
-* Nextcloud
-* Firefox (Sync + UI configuration, search engines, NoScript)
-* Email (Thunderbird?)
+* Email
 * Wezterm
 * Senpai
 * Ledger
@@ -16,5 +14,5 @@ Mostly a reminder of stuff that I need to configure (and perhaps automate).
 * Steam
 * Lagrange (start page, maybe sync?)
 * Eloquent
-* VPN
-* Wireless
+
+=> operating-systems-ideas Operating systems ideas
