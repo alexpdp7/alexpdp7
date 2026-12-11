@@ -35,6 +35,18 @@ The rest of the book is also powerful; "no silver bullet" explains how our job d
 
 Beyond Agile and Scrum, Lean might be a higher level approach to development of products in general. I think this book does a good job of illustrating Lean principles and helping you identify where they are needed and apply them.
 
+### Database in Depth (Date, 2005)
+
+=> ../../2010/12/database-in-depth-relational-theory-for-practitioners My review in Spanish
+
+The relational model is one of the best examples of something that remains unknown by many who should know it well despite being something that is everywhere.
+
+Maybe this book is not the most practical book, it is pretty theoretical by my reckoning. But if you can process a theoretical book, I think it will help you move forward in real-world practice. Perhaps it will require more effort from you, but you will also likely benefit from strong foundational knowledge.
+
+(Also there's plenty about the relational model in the book for which you may not be able to find practical implementations or any implementation at all.)
+
+(Surprisingly, according to my Spanish review, it is an opinionated book. I think I remember why. But it wasn't annoying in the way that I found Deming below to be.)
+
 ### Designing Data-Intensive Applications (Kleppmann, 2016)
 
 => ../../2020/07/designing-data-intensive-applications My review in Spanish
