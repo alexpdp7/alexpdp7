@@ -21,6 +21,9 @@ Programming languages, configuration files, DSLs for configuration
 => https://olano.dev/2023-11-30-code-is-run-more-than-read/ Code is run more than read
 A unified theory of broken software
 
+=> https://tratt.net/laurie/blog/2024/what_factors_explain_the_nature_of_software.html What Factors Explain the Nature of Software?
+Software lives in a fantasy world, software specifications can be more complex than the software itself, observing software makes you want to change it.
+
 => https://www.teamten.com/lawrence/writings/java-for-everything.html Java for Everything
 The advantages of focusing on a single language and how performance and static typing are helpful.
 
