@@ -1258,3 +1258,9 @@ An Android storage provider based on rclone. Integrate any rclone-supported file
 :programmed-in:go
 :programmed-in:kotlin
 :tool:files
+
+=> https://wordgard.net/ Wordgard
+Open-source JavaScript library implementing an in-browser rich-text editor.
+:coding:web
+:kind:library
+:programmed-in:javascript
