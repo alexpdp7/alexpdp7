@@ -1,0 +1,31 @@
+# MQTT for networked cross-platform IPC
+
+Many operating systems provide features to communicate different applications and automate their usage.
+
+A better approach would be to use MQTT:
+
+* It is cross-platform.
+* It can work across the network.
+* It is suitable for embedded use.
+* There is some websockets support.
+
+## Conventions
+
+=> https://homieiot.github.io/ The Homie convention enables the implementation of generic controls.
+
+## Bridging
+
+=> https://www.cedalo.com/blog/mosquitto-bridge-configuration See configuring Mosquitto bridge.
+
+Bridging between MQTT servers could make things more robust.
+
+For example, I would like to have a "global" MQTT server so that I can easily automate everything in multiple locations from a single place.
+
+However, this would be a single point of failure.
+
+You could run local MQTT servers to make devices in the same network be autonomous of Internet connectivity but still centralize them via bridging.
+
+## See also
+
+=> https://github.com/eclipse-mosquitto/mosquitto/issues/3421 About running Mosquitto as a user-level daemon
+=> better-meetings Meetings would benefit from using MQTT

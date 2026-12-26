@@ -289,18 +289,6 @@ https://www.seeedstudio.com/sticky/playground/
 
 See [[misc/document-formats.md]]
 
-* Touch controller/meeting controller/desktop shortcuts + calendar
-
-https://mutedeck.com/ is basically this.
-
-- API server to control Google Meet (mute, etc.)
-- Use a USB gamepad to mute in videoconferences, etc
-- Small webapp for touch interface in phone
-- Displays and alerts on upcoming events
-- See https://github.com/alexpdp7/meet-controller
-- https://github.com/IsmaelMartinez/teams-for-linux wraps the Microsoft Teams app and adds MQTT support to control mute and other features
-- https://playwright.dev/docs/api/class-electron maybe Playwright can manipulate the Slack Electron application
-- https://github.com/eclipse-mosquitto/mosquitto/issues/3421 for the glue
 * Parallel execution framework
 
 See https://github.com/alexpdp7/scripts-py-libs

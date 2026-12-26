@@ -1,0 +1,23 @@
+# Better meetings
+
+## IPC
+
+The main idea would be to make meetings controllable programatically.
+
+=> mqtt-for-networked-cross-platform-ipc Esp. using MQTT for networked cross-platform IPC, including the Homie convention
+
+## Controllers
+
+You could use as a controller:
+
+* A USB gamepad
+* A website that can be loaded on a phone
+* Other embedded devices
+
+(It would be nice to integrate calendars and notifications, etc.)
+
+## Prior art
+
+=> https://mutedeck.com/ MuteDeck
+=> https://ismaelmartinez.github.io/teams-for-linux/mqtt-integration/ Teams for Linux wraps the Microsoft Teams app and adds MQTT support to control mute and other features
+=> https://github.com/ChrisRegado/streamdeck-googlemeet#how-it-works Stream Deck Google Meet Plugin implements a Firefox extension that allows controlling Google Meet via websockets.
