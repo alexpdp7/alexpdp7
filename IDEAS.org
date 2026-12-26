@@ -1,21 +1,13 @@
 These are things I want to work on, but also bait other people into solving for me.
 
+I'm progressively moving those to [[https://alex.corcoles.net/notes/tech/ideas/][ideas]].
+
 These are mostly sorted by my interest; ideas on top of the list have more priority to me than ideas at the bottom of the list.
 
 If you have interest on any of those ideas and you want to influence my priorities (I would prefer to work on stuff that also interest others), please let me know.
 (I would use [[https://en.wikipedia.org/wiki/Score_voting#Advocacy][the immanent method voting system]] to judge other's priorities.
 If you send me a number between -1 and 1 for any ideas in these lists [or ideas outside the list!], I will add all numbers I receive and use that to estimate external interest.
 If you send me a list of ideas you are interested in, I will consider those votes with the value 1.)
-
-* Meta
-
-- https://lobste.rs/s/gns27z/what_are_your_programming_hunches_you
-
-* PiKVM Screenreader
-
-- Modern KVM products use HDMI USB capture cards and Linux gadget support to capture a display and send mouse/keyboard events to a headless machine.
-- PiKVM already has an [[https://docs.pikvm.org/ocr/][OCR feature]] that can capture an image region and run OCR on it to paste it as text to the clipboard.
-- Same principle could be used to build a screenreader for BIOS screens and the like.
 
 * Make digital life safer
 
@@ -26,13 +18,6 @@ See also [[https://alex.corcoles.net/notes/tech/internet-basics][Internet basics
 See also [[https://alex.corcoles.net/notes/tech/a-web-of-trust-network][A web of trust network]].
 
 ** Own your email or stable communities for email
-** Mutual encrypted backups
-
-** Key escrow for everyone
-
-- Easy-to-use key escrow/secret sharing
-- Provide emergency recovery of passwords, keys, 2FA, etc.
-
 * Better access to news
 ** https://github.com/las-noticias for Spain
 * Sovereign desktops

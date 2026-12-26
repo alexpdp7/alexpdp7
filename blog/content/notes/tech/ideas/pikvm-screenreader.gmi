@@ -1,0 +1,7 @@
+# PiKVM screenreader
+
+Modern KVM products use HDMI USB capture cards and Linux gadget support to capture a display and send mouse/keyboard events to a headless machine.
+
+=> https://docs.pikvm.org/ocr/ PiKVM already has an OCR feature that can capture an image region and run OCR on it to paste it as text to the clipboard.
+
+Same principle could be used to build a screenreader for BIOS screens and the like.

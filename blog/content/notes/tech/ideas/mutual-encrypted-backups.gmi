@@ -1,0 +1,21 @@
+# Mutual encrypted backups
+
+Hosting your own storage is a very useful self-hosting project. (Esp. when storage prices are reasonable.)
+
+However, a major difficulty is making good backups. An onsite backup on an external USB drive is good, but offsite backups protect against more problems.
+
+Frequently, people who host their own storage use a third-party storage provider for this purpose.
+
+An alternative could be to make it easy to set up remote encrypted backups. Then, you could ask someone you trust that also hosts their own storage to host your backups, and you could do the same in return.
+
+By using encryption, you would only have to trust them to store your backups, but you would not have to trust them spying on you.
+
+## Related concepts
+
+ZFS send/receive (although I don't think ZFS makes this totally convenient, esp. if you don't want your main copy of the files to be unencrypted for convenience)
+
+=> ../../interesting-projects The :networking:nat projects on my interesting projects list
+
+=> a-web-of-trust-network A web of trust network
+
+IPv6 adoption

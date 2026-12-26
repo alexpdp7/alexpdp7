@@ -30,6 +30,8 @@ Add web of trust authorization to a network such as Yggdrasil:
 * Create a web of trust identity to represent "a web crawler". Configure my web servers to allow traffic from identities linked to web crawlers I trust.
 * Provide a web server that can provide different content in the same URL depending on the web of trust identities that trust the visitor.
 
+=> mutual-encrypted-backups This would also make mutual encrypted backups and similar projects simpler.
+
 ## Alternatives
 
 Because Yggdrasil device IPv6 addresses are identity-based, allow and block lists of Yggdrasil IPv6 addresses might work well too. An implementation based on fetching address lists from URLs periodically and using them to configure firewalls and other systems might be a valid approach.

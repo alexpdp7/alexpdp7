@@ -205,6 +205,7 @@ Protocol for establishing peer-to-peer connections over the Internet
 :coding:distributed
 :programmed-in:rust
 :kind:library
+:networking:nat
 
 => https://github.com/magic-wormhole/magic-wormhole Magic Wormhole
 Library and tool to transfer files peer-to-peer
@@ -213,6 +214,7 @@ Library and tool to transfer files peer-to-peer
 :kind:library
 :kind:cli
 :tool:transfer
+:networking:nat
 
 => https://www.singer.io/ Singer
 Standard for data sources and sinks
@@ -784,12 +786,14 @@ Overlay Internet on top of the Internet
 :kind:service
 :programmed-in:go
 :networking
+:networking:nat
 
 => https://dn42.eu/ dn42
 Public VPN
 :vpn:public
 :kind:service
 :networking
+:networking:nat
 
 => https://netbird.io/ Netbird
 Tailscale alternative
@@ -797,6 +801,7 @@ Tailscale alternative
 :networking
 :programmed-in:go
 :kind:service
+:networking:nat
 
 => https://datatracker.ietf.org/group/privacypass/about/ Privacy Pass
 Anonymous authorization

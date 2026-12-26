@@ -1,9 +1,15 @@
 # Ideas
 
+=> pikvm-screenreader PiKVM screenreader
 => a-web-of-trust-network A web of trust network
+=> mutual-encrypted-backups Mutual encrypted backups
 => real-time-relations Real-time relations
 => customizable-external-storage-for-applications Customizable external storage for applications
 => user-interface-testing-and-translation User interface testing and translation
 => what-i-would-like-to-see-in-a-forge What I would like to see in a forge
 => a-monitoring-system A monitoring system
 => operating-systems-ideas Operating systems ideas
+
+## See also
+
+=> https://lobste.rs/s/gns27z/what_are_your_programming_hunches_you What are your programming "hunches" you haven't yet investigated?
