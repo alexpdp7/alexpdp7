@@ -19,6 +19,8 @@ Notes about some books and long articles I like:
 
 ## Tech
 
+=> tech/ideas A list of ideas
+
 => tech/how-this-site-works How this site works
 
 => tech/books Technical books I've read
@@ -27,17 +29,14 @@ Notes about some books and long articles I like:
 => tech/running-commands-in-linux Running commands in Linux
 => tech/ssh-for-beginners SSH for beginners
 => tech/containers-might-not-be-the-right-answer Containers might not be the right answer
-=> tech/a-monitoring-system A monitoring system
 
 => tech/git-advice Git advice
 => tech/github-annoyances GitHub annoyances
-=> tech/what-i-would-like-to-see-in-a-forge What I would like to see in a forge
 
 => tech/internet-communication-channels Internet communication channels
 => tech/modern-irc Modern IRC
 => tech/migadu Migadu
 => tech/internet-basics Internet basics
-=> tech/customizable-external-storage-for-applications Customizable external storage for applications
 
 => tech/document-formats Document formats
 => tech/ledger Ledger
@@ -64,15 +63,13 @@ Notes about some books and long articles I like:
 
 => tech/about-relational-databases About relational databases
 => tech/prolog-vs-sql Prolog vs. SQL
-=> tech/real-time-relations Real-time relations
 => tech/motivating-example-for-logical-replication-for-dynamic-ui Motivating example for logical replication for dynamic UI
 
 => tech/take-the-less-traveled-road Take the less traveled road
 => tech/the-tragedy-of-the-geeks The tragedy of the geeks
 => tech/the-compliance-device-and-the-cult-device The compliance device and the cult device
-=> tech/a-web-of-trust-network A web of trust network
+=> tech/ideas/a-web-of-trust-network A web of trust network
 
-=> tech/operating-systems-ideas Operating systems ideas
 
 ### Gadgets
 
