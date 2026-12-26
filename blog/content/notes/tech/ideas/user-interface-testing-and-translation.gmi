@@ -1,0 +1,15 @@
+# User interface testing and translation
+
+Sometimes I try to help translate software I like. Software like Weblate shows translatable strings without context. I believe this is not conductive to good translations.
+
+Ideally, you would be able to see the translatable strings in context.
+
+To make software easy to translate, hooking into user interface testing might be an interesting idea.
+
+If you have user interface tests, then you should be able to add instructions to capture the user interface at different steps of the test.
+
+=> https://arxman.com/micoo/ You could then use these captures for visual testing with software such as Micoo.
+
+But you could also feed those captures into software such as Weblate to show the translations in context.
+
+A possible interface would be a large canvas where you could see all the captures and edit in place the translations.
