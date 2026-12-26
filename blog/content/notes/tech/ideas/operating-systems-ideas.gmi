@@ -22,7 +22,7 @@ If making Flatpaks for Windows and macOS was the best way for proprietary softwa
 
 NixOS/Home Manager seem like a good solution, but they are too all-or-nothing for my tastes and they lock you in excessively in my opinion.
 
-=> ../../cgit/alex/alexpdp7.git/tree/workstation See my workstation setup.
+=> ../../../cgit/alex/alexpdp7.git/tree/workstation See my workstation setup.
 
 ### Wireless networks/VPN connections
 
