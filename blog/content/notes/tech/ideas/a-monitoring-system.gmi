@@ -1,5 +1,7 @@
 # A monitoring system
 
+=> https://github.com/alexpdp7/monitoring See also a rough draft of an implementation.
+
 Nagios is much-maligned, but pretty much has the most solid design of a monitoring system I have seen:
 
 * Nagios is stable because it is old and focused.
