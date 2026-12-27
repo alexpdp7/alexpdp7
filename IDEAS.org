@@ -82,11 +82,6 @@ This is basically a hybrid of https://linuxcontainers.org/incus/ and https://pro
 
 ** A terminal web browser with native HTMX support, but without JavaScript support
 ** A [[https://alex.corcoles.net/notes/ideas/static-pages][static pages]] service that requires no accounts and can support easy publishing of dual HTTP/HTML + Gemini/Gemtext sites
-* Responsive handwriting
-
-- A tool that helps create handwritten documents that adapt to different screen and text sizes
-- [[https://alexpdp7.github.io/responsive-handwriting/][Manual proof of concept]].
-
 * Better text linters
 
 - Eloquent "flatpaks" LanguageTool, Homebrew seems to package the server for macOS.
