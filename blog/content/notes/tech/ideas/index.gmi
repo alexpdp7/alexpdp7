@@ -1,5 +1,6 @@
 # Ideas
 
+Better access to news
 => pikvm-screenreader PiKVM screenreader
 => a-web-of-trust-network A web of trust network
 => mutual-encrypted-backups Mutual encrypted backups
