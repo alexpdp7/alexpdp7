@@ -1,3 +1,5 @@
+notes/ideas/static-pages notes/tech/ideas/static-pages
+
 notes/tech/a-monitoring-system notes/tech/ideas/a-monitoring-system
 notes/tech/a-web-of-trust-network notes/tech/ideas/a-web-of-trust-network
 notes/tech/customizable-external-storage-for-applications notes/tech/ideas/customizable-external-storage-for-applications

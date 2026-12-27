@@ -11,6 +11,7 @@
 => what-i-would-like-to-see-in-a-forge What I would like to see in a forge
 => a-monitoring-system A monitoring system
 => operating-systems-ideas Operating systems ideas
+=> static-pages Static pages
 
 ## See also
 
