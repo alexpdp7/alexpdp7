@@ -70,7 +70,6 @@ Notes about some books and long articles I like:
 => tech/the-compliance-device-and-the-cult-device The compliance device and the cult device
 => tech/ideas/a-web-of-trust-network A web of trust network
 
-
 ### Gadgets
 
 => tech/gadgets/about-headphones About headphones
