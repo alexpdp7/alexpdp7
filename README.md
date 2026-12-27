@@ -26,28 +26,3 @@ Más cosas escritas [en español](https://alex.corcoles.net/notas/) y [en inglé
 * [The database schema for my health metrics tracking system](weight/), which has a web UI via [zqxjkcrud](https://github.com/alexpdp7/zqxjkcrud/), my CRUD rapid development framework.
 
 [More writing in English here](https://alex.corcoles.net/notes/).
-
-## Other usable projects of mine
-
-(From less to more niche)
-
-* https://github.com/remote-es/remotes This is a repository listing companies which offer full-time remote jobs with Spanish contracts
-* https://github.com/festivus-es/festivus ICS calendars of bank holidays in Spain, by city
-* https://github.com/alexpdp7/rpi-zero-usb-iso Converts a Raspberry Pi Zero 2W into a virtual USB drive for ISO
-* https://github.com/alexpdp7/ubpkg Upstream binary package installer
-* https://github.com/alexpdp7/selfhostwatch Publishing update history of self-hosted project packages such as YunoHost
-* https://github.com/alexpdp7/search-portal Static site generator to create your own search portal
-* https://github.com/alexpdp7/frozenplanetoid Static site generator from RSS feeds
-* https://github.com/alexpdp7/windows-usb Converts a Windows ISO into a bootable USB image
-* https://github.com/alexpdp7/seaweedfs-rpm RPM packaging for seaweedfs, a distributed storage engine
-* https://github.com/alexpdp7/djot-log A daily work log with time tracking
-* https://github.com/alexpdp7/zqxjkcrud A declarative, coder-friendly CRUD system
-* https://github.com/alexpdp7/ressh Try connecting to an SSH service until it works
-* https://github.com/alexpdp7/responsive-handwriting Proof of concept about making responsive handwriting
-* https://github.com/alexpdp7/tojson A system to allow software to read JSON-like configuration from arbitrary formats
-* https://github.com/alexpdp7/language-tool-utils Tools to run LanguageTool locally
-* https://github.com/alexpdp7/termflux A terminal client for Miniflux
-* https://github.com/alexpdp7/xbar-team-clock An xbar/Argos plugin to create a custom world clock for your team
-* https://github.com/alexpdp7/ragent A Nagios-compatible monitoring agent
-* https://github.com/alexpdp7/nagios-otel Nagios perfdata to OpenTelemetry
-* https://github.com/alexpdp7/talos-check Check for available updates for Talos K8S clusters, including Nagios check
