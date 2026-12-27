@@ -207,7 +207,6 @@ See also https://alex.corcoles.net/notes/tech/operating-systems-ideas
 - https://github.com/DavHau/nix-portable/issues/66
 - https://github.com/nix-community/home-manager/issues/3752#issuecomment-1566179742
 
-* [[https://github.com/alexpdp7/tojson/][Standard configuration processing layer]]
 * Databases in text markup documents
 
 - Embed queries of tables

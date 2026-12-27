@@ -44,6 +44,7 @@ Más cosas escritas [en español](https://alex.corcoles.net/notas/) y [en inglé
 * https://github.com/alexpdp7/zqxjkcrud A declarative, coder-friendly CRUD system
 * https://github.com/alexpdp7/ressh Try connecting to an SSH service until it works
 * https://github.com/alexpdp7/responsive-handwriting Proof of concept about making responsive handwriting
+* https://github.com/alexpdp7/tojson A system to allow software to read JSON-like configuration from arbitrary formats
 * https://github.com/alexpdp7/language-tool-utils Tools to run LanguageTool locally
 * https://github.com/alexpdp7/termflux A terminal client for Miniflux
 * https://github.com/alexpdp7/xbar-team-clock An xbar/Argos plugin to create a custom world clock for your team
