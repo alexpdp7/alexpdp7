@@ -10,3 +10,14 @@ Send me a message with XMPP/Jabber to koalillo at conversations dot im.
 => https://alex.femto.pub/@yo@alex.femto.pub/ My @yo@alex.femto.pub general Fediverse account in Spanish
 => https://github.com/alexpdp7/alexpdp7 My personal repository in GitHub and my account with more material. This repository contains this entire site, so you can check there its change history.
 => https://www.linkedin.com/in/alexcorcoles/ My LinkedIn profile
+
+## IRC
+
+I'm on Libera.Chat and tilde.chat as koalillo.
+
+=> notes/tech/internet-communication-channels See my notes as to why classic IRC as on those networks is cumbersome for most users.
+
+If you want to test out modern IRC, I always hang out on ##pdp7 on the Ergo network. The Ergo network supports modern IRC features that enable a smoother experience for new users:
+
+=> https://ergo.chat/gamja/?channels=##pdp7 Use your browser to connect to ##pdp7 on the Ergo network using the Gamja client
+=> https://ergo.chat/kiwi/##pdp7 Use your browser to connect to ##pdp7 on the Ergo network using the Kiwi client

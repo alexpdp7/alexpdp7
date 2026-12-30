@@ -10,3 +10,14 @@ Envíame un mensaje por XMPP/Jabber a koalillo arroba conversations punto im
 => https://alex.femto.pub/@coder@alex.femto.pub/ Mi cuenta sobre programación en inglés en el Fediverso @coder@alex.femto.pub
 => https://github.com/alexpdp7/alexpdp7 Mi repositorio personal en GitHub y mi cuenta con más material. Esta web está dentro de ese repositorio, así que allí podéis ver todo el histórico de cambios.
 => https://www.linkedin.com/in/alexcorcoles/ Mi perfil en LinkedIn
+
+## IRC
+
+Estoy en Libera.Chat y tilde.chat como koalillo.
+
+=> notes/tech/internet-communication-channels Tengo unas notas (en inglés) sobre por qué el IRC clásico como el de esas redes no es conveniente para la mayoría.
+
+Si quieres probar el IRC moderno, siempre estoy en el canal ##pdp7 en la red Ergo. La red Ergo soporta funcionalidades de IRC moderno que dan una experiencia más práctica a los usuarios nuevos:
+
+=> https://ergo.chat/gamja/?channels=##pdp7 Entra con un navegador a ##pdp7 en Ergo con el interfaz Gamja
+=> https://ergo.chat/kiwi/##pdp7 Entra con un navegador a ##pdp7 en Ergo con el interfaz Kiwi
