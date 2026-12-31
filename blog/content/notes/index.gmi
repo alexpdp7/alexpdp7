@@ -96,6 +96,7 @@ In decreasing order of usability and generality:
 => https://github.com/alexpdp7/djot-log A daily work log with time tracking
 => https://github.com/alexpdp7/zqxjkcrud A declarative, coder-friendly CRUD system
 => https://github.com/alexpdp7/ressh Try connecting to an SSH service until it works
+=> https://github.com/alexpdp7/human-rank.py A collection of small programs to help create rankings
 => https://github.com/alexpdp7/responsive-handwriting Proof of concept about making responsive handwriting
 => https://github.com/alexpdp7/tojson A system to allow software to read JSON-like configuration from arbitrary formats
 => https://github.com/alexpdp7/language-tool-utils Tools to run LanguageTool locally
