@@ -21,3 +21,7 @@ If you want to test out modern IRC, I always hang out on ##pdp7 on the Ergo netw
 
 => https://ergo.chat/gamja/?channels=##pdp7 Use your browser to connect to ##pdp7 on the Ergo network using the Gamja client
 => https://ergo.chat/kiwi/##pdp7 Use your browser to connect to ##pdp7 on the Ergo network using the Kiwi client
+
+## Other
+
+=> https://www.imdb.com/user/p.pop7fysosno3cnq646p3lvc544/ratings/ My ratings on the IMDb
