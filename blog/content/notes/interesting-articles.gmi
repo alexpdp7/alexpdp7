@@ -76,6 +76,8 @@ About janky browser applications and websites.
 
 => https://blog.gitbutler.com/git-tips-3-really-large-repositories/ Git Tips 3: Really Large Repositories
 
+=> https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/git-no-forge/ Git without a forge
+
 ### Accessibility
 
 => https://xogium.me/the-text-mode-lie-why-modern-tuis-are-a-nightmare-for-accessibility The text mode lie: why modern TUIs are a nightmare for accessibility
