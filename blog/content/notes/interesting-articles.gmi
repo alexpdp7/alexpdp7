@@ -124,6 +124,9 @@ About moderation in small communities
 => https://apenwarr.ca/log/20171213 An epic treatise on scheduling, bug tracking, and triage
 No non-sense opinions on project management I mostly agree with
 
+=> https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/bugtracker-separate/ Separation of concerns in a bug tracker
+Some additional notes on how project tracking should work
+
 ## News
 
 => https://www.currentaffairs.org/2020/08/the-truth-is-paywalled-but-the-lies-are-free/ The Truth Is Paywalled But The Lies Are Free
