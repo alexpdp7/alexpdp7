@@ -561,6 +561,10 @@ Regular expression alternative
 Explains parser types
 :coding:parsing
 
+=> https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/parsing/ In which I have Opinions about parsing and grammars
+More notes about parser types
+:coding:parsing
+
 => https://www.scryer.pl/ Scryer Prolog
 Prolog with efficient strings
 :coding:language
