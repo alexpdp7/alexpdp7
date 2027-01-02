@@ -1264,3 +1264,10 @@ Open-source JavaScript library implementing an in-browser rich-text editor.
 :coding:web
 :kind:library
 :programmed-in:javascript
+
+=> https://sr.ht/~sircmpwn/thunderbolt/ Thunderbolt
+A runtime for the Bolt scripting language
+:coding:language
+:kind:library
+:programmed-in:bolt
+:programmed-in:c
