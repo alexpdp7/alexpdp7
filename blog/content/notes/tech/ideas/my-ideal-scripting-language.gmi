@@ -185,3 +185,6 @@ Statically-typed language that compiles to bash
 
 => https://brutal-unix.com/ Brutal Unix
 POSIX shell script library, including test runner and multi-file shell scripts
+
+=> https://sr.ht/~sircmpwn/thunderbolt/ Thunderbolt
+A runtime for the Bolt scripting language, what prompted me to write this.
