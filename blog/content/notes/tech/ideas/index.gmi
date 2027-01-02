@@ -1,5 +1,7 @@
 # Ideas
 
+=> https://alex.corcoles.net/cgit/alex/alexpdp7.git/tree/IDEAS.org I'm slowly migrating stuff from my previous document to the page you are reading now.
+
 Better access to news
 => pikvm-screenreader PiKVM screenreader
 => a-web-of-trust-network A web of trust network
