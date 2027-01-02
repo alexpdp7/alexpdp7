@@ -1,0 +1,184 @@
+# My ideal scripting language
+
+In 2025, I started writing scripts as dependency-less Python scripts.
+
+=> ../misc-python-stuff.gmi You can find many of my notes about that here.
+
+## Important considerations
+
+### Cross-platform
+
+My ideal scripting language would make it as simple as possible to write scripts that work on Windows.
+
+### Language tooling
+
+My ideal scripting language would be amenable to having good LSP implementations.
+
+### REPL and notebooks
+
+My ideal scripting language would have a great REPL and perhaps good integration into some notebook interface.
+
+### Sandboxing and security
+
+It would be nice to consider sandboxing and security.
+
+### Testing
+
+Built-in tests and doctests would be nice
+
+### Documentation
+
+Ways to embed documentation in code and produce documentation sites would be nice.
+
+Perhaps also support to generate man pages?
+
+### WASM
+
+Some kind of WASM support?
+
+## Caveats
+
+### Subprocesses
+
+Most of my scripts start with a boring, repetitive wrapper around subprocess.run.
+
+The main purpose of the wrapper is to set the default of the check argument to true, so that run fails by default if the executed command does not exit with 0.
+
+In general, most of those wrappers also expand to log the command they run with shlex.join so that you can copy and paste the commands into your shell.
+
+Other common expansions are to capture output. Here it should be convenient to capture UTF-8 and binary output.
+
+The other function of this wrapper is reducing the amount of typing to use arrays as the arguments. Typically I use the wrapper as:
+
+```
+_("whatever", some_variable, "--foo", bar, capture=True)
+```
+
+But this is problematic when I want to build the array dynamically from arrays.
+
+Interpolation is another area to explore.
+
+=> https://github.com/matklad/xshell The xshell Rust crate implements specific string interpolation to handle arrays and others better when spawning subprocesses.
+
+My ideal scripting language would make executing commands very terse, yet resistant to whitespace issues and safe (stopping by default on errors), and make it easy to escape to lower level functionality when needed.
+
+### Argument parsing, configuration, and environment variables
+
+The Python stdlib argparse module is good, but a bit clunky. The clap Rust crate is brilliant, but likely excessively complex.
+
+It would also be awesome to add support for configuration files and environment variables in an integrated manner.
+
+### Data formats
+
+Python only supports JSON out of the box and some limited support for TOML.
+
+YAML is very common, ideally it should be supported without dependencies.
+
+Maybe some support for lightweight markup languages would be interesting.
+
+Djot is a minimal markup that is designed to be easier to parse than Markdown.
+
+Other interesting prior art:
+
+=> https://github.com/leanprover/verso Verso (from Lean)
+=> https://docs.racket-lang.org/scribble/index.html Scribble (from Racket)
+=> https://bford.info/2022/12/28/minml/ MinML
+
+### Parsing
+
+Regexes are good, but it would be nice to have something more sophisticated built-in.
+
+=> https://janet-lang.org/docs/peg.html The Janet language has built-in PEG support.
+
+There are also alternatives to common regex syntax.
+
+=> https://rosie-lang.org/
+=> https://pomsky-lang.org/
+
+Perhaps regex could be somehow included in the language.
+
+=> https://bford.info/pub/lang/matchertext/ Matchertext looks interesting too.
+
+### Multiline strings
+
+Python f-strings and textwrap.dedent make it reasonably simple to embed short text files in scripts, but it's still a bit too wordy.
+
+Multiline strings should look good in indented code.
+
+### Static typing
+
+When writing scripts in Rust, it was very nice to avoid entire classes of common errors in dynamic languages.
+
+My ideal scripting language would have a good static type system with enough type inference so you do not have to write complex type signatures.
+
+### Secrets
+
+My ideal scripting language would have built-in support for storing secrets using native platform capabilities such as keyrings.
+
+### System directories
+
+In Python, appdirs and others are external dependencies to locate configuration, cache, etc. directories in a cross-platform manner.
+
+My ideal scripting language would have this support built-in without dependencies.
+
+### Using dependencies, becoming a dependency, becoming a package
+
+Although the main purpose of this document is to describe a language that you can use to write scripts without dependencies, it would be cool to be able to use dependencies easily.
+
+=> https://rust-lang.github.io/rfcs/3424-cargo-script.html Cargo scripts in Rust are interesting, although they have issues like no LSP support.
+
+Packaging scripts as libraries and installable packages would be great. Cargo seems to be the state of the art here. Maybe having good support for dependencies in Git and monorepos would be good.
+
+Ideally, generating single-file binaries either by compilation or bundling would be great, esp. when it might not be possible to expect anything installed.
+
+### HTTP requests
+
+Making simple HTTP requests should be short and easy.
+
+## The good stuff
+
+### pathlib
+
+The Python stdlib pathlib module is fantastic. Esp. the (read|write)_(text|bytes) methods.
+
+Integrated globbing and walking are awesome.
+
+My ideal scripting language would always work with structured path values that are cross-platform, inmune to whitespace issues, and have no legacy cruft using strings to represent paths.
+
+### Support for archive formats and hashing
+
+The Python stdlib compression module provides good support for handling archives without installed utilities.
+
+The Python stdlib hashlib module does the same for hashes.
+
+### Parallelization
+
+concurrent.futures with map and ThreadPoolExecutor/ProcessPoolExecutor are a bit wordy, but you can implement parallel bits conveniently with them.
+
+### Reading secrets
+
+The Python stdlib getpass module is nice.
+
+### Logging
+
+There should be good support for configurable logging. It would be nice to make it convenient to implement --verbose, --debug, etc. flags and timestamped output.
+
+### Database support and querying
+
+Built-in SQLite support would be nice, but perhaps something like LMDB could be nicer for scripts?
+
+Good support for querying in-memory data structures like LINQ would be awesome.
+
+## Prior art
+
+=> https://github.com/oils-for-unix/oils/ Oils
+=> https://github.com/oils-for-unix/oils/wiki/Internal-DSLs-for-Shell Internal DSLs for Shell
+=> https://github.com/oils-for-unix/oils/wiki/Alternative-Shells Alternative Shells
+
+Oils is a very interesting scripting language, but the real gems are those two pages in their wiki that examine many ways of scripting.
+
+=> https://github.com/igor-petruk/scriptisto Shebang for single-line scripts with dependencies, packaged in many distros.
+
+=> https://amber-lang.com/ Statically-typed language that compiles to bash
+
+=> https://brutal-unix.com/ POSIX shell script library, including test runner and multi-file shell scripts

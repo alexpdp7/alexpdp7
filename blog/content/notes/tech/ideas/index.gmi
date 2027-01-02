@@ -7,6 +7,7 @@ Better access to news
 => real-time-relations Real-time relations
 => customizable-external-storage-for-applications Customizable external storage for applications
 => mqtt-for-networked-cross-platform-ipc MQTT for networked cross platform IPC
+=> my-ideal-scripting-language My ideal scripting language
 => user-interface-testing-and-translation User interface testing and translation
 => better-meetings Better meetings
 => what-i-would-like-to-see-in-a-forge What I would like to see in a forge

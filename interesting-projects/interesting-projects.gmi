@@ -465,15 +465,6 @@ Typed Racket
 :coding:lisp
 :coding:static-typing
 
-=> https://github.com/oils-for-unix/oils/ Oils
-Script programming language. See also:
-=> https://github.com/oils-for-unix/oils/wiki/Internal-DSLs-for-Shell Internal DSLs for Shell
-=> https://github.com/oils-for-unix/oils/wiki/Alternative-Shells Alternative Shells
-:programmed-in:python
-:coding:language
-:kind:cli
-:tool:shell
-
 => https://amber-lang.com/ Amber
 Statically-typed language that compiles to bash
 :programmed-in:rust
