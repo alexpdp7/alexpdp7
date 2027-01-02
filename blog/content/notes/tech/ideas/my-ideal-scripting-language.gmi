@@ -177,8 +177,11 @@ Good support for querying in-memory data structures like LINQ would be awesome.
 
 Oils is a very interesting scripting language, but the real gems are those two pages in their wiki that examine many ways of scripting.
 
-=> https://github.com/igor-petruk/scriptisto Shebang for single-line scripts with dependencies, packaged in many distros.
+=> https://github.com/igor-petruk/scriptisto Scriptisto
+Shebang for single-line scripts with dependencies, packaged in many distros.
 
-=> https://amber-lang.com/ Statically-typed language that compiles to bash
+=> https://amber-lang.com/ Amber
+Statically-typed language that compiles to bash
 
-=> https://brutal-unix.com/ POSIX shell script library, including test runner and multi-file shell scripts
+=> https://brutal-unix.com/ Brutal Unix
+POSIX shell script library, including test runner and multi-file shell scripts
